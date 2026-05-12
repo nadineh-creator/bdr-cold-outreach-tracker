@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vercel/
+
+# Excel data files — drop in locally each week, don't commit
+data/*.xlsx
+data/*.xls
+
+# Pipeline output — backed up in dashboard/public/
+output/
+
+# OS
+.DS_Store
+.DS_Store?
+
+# Empty placeholder file
+scale army test project

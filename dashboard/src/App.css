@@ -1,0 +1,323 @@
+/* ════════════════════════════════════════════════
+   Y2K BDR COLD OUTREACH TRACKER — STYLES
+   ════════════════════════════════════════════════ */
+
+/* ── Header ──────────────────────────────────────── */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+  padding: 36px 24px 28px;
+  background: linear-gradient(135deg, #FFD6EC 0%, #E8D5FF 50%, #C8E8FF 100%);
+  border-radius: 24px;
+  border: 3px solid #fff;
+  box-shadow: 0 8px 32px rgba(180, 120, 220, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.header::before {
+  content: '✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦';
+  display: block;
+  font-size: 0.8rem;
+  color: #c084fc;
+  letter-spacing: 6px;
+  margin-bottom: 12px;
+  opacity: 0.7;
+}
+
+.header::after {
+  content: '✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦ ★ ✦';
+  display: block;
+  font-size: 0.8rem;
+  color: #c084fc;
+  letter-spacing: 6px;
+  margin-top: 12px;
+  opacity: 0.7;
+}
+
+.header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.8rem;
+  font-weight: 400;
+  background: linear-gradient(90deg, #e879a8, #a855f7, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.header .week-label {
+  display: inline-block;
+  margin-top: 10px;
+  background: rgba(255,255,255,0.7);
+  border: 2px solid #e9d5ff;
+  border-radius: 999px;
+  padding: 4px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #7c3aed;
+  letter-spacing: 0.04em;
+}
+
+/* ── Section titles ──────────────────────────────── */
+.section-title {
+  font-size: 1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7c3aed;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title::before,
+.section-title::after {
+  content: '✦';
+  color: #f472b6;
+  font-size: 0.9rem;
+}
+
+/* ── Section spacing ─────────────────────────────── */
+.section {
+  margin-bottom: 32px;
+}
+
+/* ── Card grid ───────────────────────────────────── */
+.card-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.card-grid-4-special {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+/* ── KPI Cards ───────────────────────────────────── */
+.kpi-card {
+  border-radius: 20px;
+  padding: 24px 20px;
+  border: 3px solid rgba(255,255,255,0.9);
+  box-shadow: 0 6px 20px rgba(160,80,200,0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+.kpi-card::after {
+  content: attr(data-sparkle);
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 1.2rem;
+  opacity: 0.5;
+}
+
+/* Pastel gradient per card type */
+.card-pink    { background: linear-gradient(135deg, #FFE4F0 0%, #FFD0E8 100%); }
+.card-lavender{ background: linear-gradient(135deg, #EDE4FF 0%, #DDD0FF 100%); }
+.card-blue    { background: linear-gradient(135deg, #DDF0FF 0%, #C8E6FF 100%); }
+.card-mint    { background: linear-gradient(135deg, #D8FFEe 0%, #C0FFE0 100%); }
+.card-peach   { background: linear-gradient(135deg, #FFE8D0 0%, #FFD8B8 100%); }
+.card-yellow  { background: linear-gradient(135deg, #FFF8C8 0%, #FFEEA0 100%); }
+.card-rose    { background: linear-gradient(135deg, #FFD8D8 0%, #FFC0C0 100%); }
+.card-sky     { background: linear-gradient(135deg, #D0F4FF 0%, #B8ECFF 100%); }
+
+.kpi-card .kpi-label {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #7c3aed;
+  margin-bottom: 10px;
+}
+
+.kpi-card .kpi-value {
+  font-size: 2.6rem;
+  font-weight: 900;
+  line-height: 1;
+  color: #2d2040;
+}
+
+.kpi-card .kpi-sub {
+  font-size: 0.75rem;
+  color: #9c7abb;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+/* Ratio card — slightly different style */
+.card-ratio .kpi-value {
+  font-size: 2rem;
+  color: #6d28d9;
+}
+
+/* ── Two-column layout ───────────────────────────── */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ── Panel (chart / table wrapper) ──────────────── */
+.panel {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(8px);
+  border: 3px solid rgba(255,255,255,0.95);
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 6px 24px rgba(160,80,200,0.1);
+}
+
+.panel h2 {
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7c3aed;
+  margin-bottom: 20px;
+}
+
+/* ── Titles section ──────────────────────────────── */
+.titles-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.titles-panel {
+  border-radius: 20px;
+  padding: 24px;
+  border: 3px solid rgba(255,255,255,0.9);
+  box-shadow: 0 6px 20px rgba(160,80,200,0.1);
+}
+
+.titles-panel.good {
+  background: linear-gradient(135deg, #D8FFE8 0%, #C0F4D4 100%);
+}
+
+.titles-panel.wrong {
+  background: linear-gradient(135deg, #FFE8E8 0%, #FFD4D4 100%);
+}
+
+.titles-panel h3 {
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 16px;
+}
+
+.titles-panel.good h3  { color: #166534; }
+.titles-panel.wrong h3 { color: #991b1b; }
+
+.titles-panel ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.titles-panel ul li {
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.titles-panel.good  ul li { background: rgba(255,255,255,0.7); color: #166534; border: 2px solid #bbf7d0; }
+.titles-panel.wrong ul li { background: rgba(255,255,255,0.7); color: #991b1b; border: 2px solid #fecaca; }
+
+/* ── Deal Owner Table ────────────────────────────── */
+.owner-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.owner-table th {
+  text-align: left;
+  padding: 8px 0;
+  border-bottom: 3px solid #e9d5ff;
+  color: #7c3aed;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.owner-table td {
+  padding: 10px 0;
+  border-bottom: 1px solid #f3e8ff;
+  color: #3b0764;
+  font-weight: 600;
+}
+
+.owner-table td:last-child {
+  text-align: right;
+  font-weight: 800;
+  color: #6d28d9;
+}
+
+/* ── TOF Rate ────────────────────────────────────── */
+.tof-panel {
+  text-align: center;
+  padding: 40px 24px;
+  background: linear-gradient(135deg, #FFF0F8 0%, #EDE4FF 100%);
+}
+
+.tof-panel .tof-value {
+  font-size: 5rem;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.tof-panel .tof-label {
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #7c3aed;
+}
+
+.tof-panel .tof-sub {
+  font-size: 0.78rem;
+  color: #9c7abb;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.tof-green { color: #16a34a; }
+.tof-amber { color: #d97706; }
+.tof-red   { color: #dc2626; }
+
+/* ── Loading / Error ─────────────────────────────── */
+.status-screen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60vh;
+  font-size: 1.2rem;
+  color: #7c3aed;
+  font-weight: 700;
+}
+
+/* ── Responsive ──────────────────────────────────── */
+@media (max-width: 900px) {
+  .card-grid-4,
+  .card-grid-4-special { grid-template-columns: repeat(2, 1fr); }
+  .two-col             { grid-template-columns: 1fr; }
+  .titles-grid         { grid-template-columns: 1fr; }
+  .header h1           { font-size: 2rem; }
+}
+
+@media (max-width: 520px) {
+  .card-grid-4,
+  .card-grid-4-special { grid-template-columns: 1fr; }
+}
